@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="541" viewBox="0 0 480 541" role="img" aria-label="Coding habits over the last 30 days: 258 pushes to 6 repositories, active on 16 of those days. Most active around 00:00 IST, and on Fri.">
-<title>Coding habits over the last 30 days: 258 pushes to 6 repositories, active on 16 of those days. Most active around 00:00 IST, and on Fri.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="541" viewBox="0 0 480 541" role="img" aria-label="Coding habits over the last 30 days: 260 pushes to 7 repositories, active on 16 of those days. Most active around 00:00 IST, and on Fri.">
+<title>Coding habits over the last 30 days: 260 pushes to 7 repositories, active on 16 of those days. Most active around 00:00 IST, and on Fri.</title>
 <defs>
 <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#504B45"/><stop offset="1" stop-color="#3C3B37"/></linearGradient>
 <linearGradient id="btn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7D7871"/><stop offset="1" stop-color="#595953"/></linearGradient>
@@ -65,25 +65,25 @@ text{font-family:'Courier Prime',ui-monospace,SFMono-Regular,Menlo,Consolas,'Lib
 <g class="o o3"><rect class="bar" style="animation-delay:1.76s" x="119.84" y="162.00" width="11.12" height="2.00" rx="1.5" fill="#AE9DA7" opacity=".35"/></g>
 <g class="o o3"><rect class="bar" style="animation-delay:1.78s" x="134.96" y="162.00" width="11.12" height="2.00" rx="1.5" fill="#AE9DA7" opacity=".35"/></g>
 <g class="o o3"><rect class="bar" style="animation-delay:1.79s" x="150.08" y="162.00" width="11.12" height="2.00" rx="1.5" fill="#AE9DA7" opacity=".35"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:1.81s" x="165.20" y="162.00" width="11.12" height="2.00" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:1.81s" x="165.20" y="162.00" width="11.12" height="2.00" rx="1.5" fill="#AE9DA7" opacity=".35"/></g>
 <g class="o o3"><rect class="bar" style="animation-delay:1.82s" x="180.32" y="162.00" width="11.12" height="2.00" rx="1.5" fill="#AE9DA7" opacity=".35"/></g>
 <g class="o o3"><rect class="bar" style="animation-delay:1.84s" x="195.44" y="162.00" width="11.12" height="2.00" rx="1.5" fill="#AE9DA7" opacity=".35"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:1.85s" x="210.56" y="162.00" width="11.12" height="2.00" rx="1.5" fill="#AE9DA7" opacity=".35"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:1.87s" x="225.68" y="153.46" width="11.12" height="10.54" rx="1.5" fill="#AE9DA7"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:1.88s" x="240.80" y="144.43" width="11.12" height="19.57" rx="1.5" fill="#AE9DA7"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:1.90s" x="255.92" y="150.45" width="11.12" height="13.55" rx="1.5" fill="#AE9DA7"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:1.92s" x="271.04" y="158.73" width="11.12" height="5.27" rx="1.5" fill="#AE9DA7"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:1.93s" x="286.16" y="156.47" width="11.12" height="7.53" rx="1.5" fill="#AE9DA7"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:1.94s" x="301.28" y="94.00" width="11.12" height="70.00" rx="1.5" fill="#AE9DA7"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:1.96s" x="316.40" y="132.39" width="11.12" height="31.61" rx="1.5" fill="#AE9DA7"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:1.97s" x="331.52" y="150.45" width="11.12" height="13.55" rx="1.5" fill="#AE9DA7"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:1.99s" x="346.64" y="160.24" width="11.12" height="3.76" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:1.85s" x="210.56" y="153.46" width="11.12" height="10.54" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:1.87s" x="225.68" y="144.43" width="11.12" height="19.57" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:1.88s" x="240.80" y="150.45" width="11.12" height="13.55" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:1.90s" x="255.92" y="158.73" width="11.12" height="5.27" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:1.92s" x="271.04" y="156.47" width="11.12" height="7.53" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:1.93s" x="286.16" y="94.00" width="11.12" height="70.00" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:1.94s" x="301.28" y="132.39" width="11.12" height="31.61" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:1.96s" x="316.40" y="150.45" width="11.12" height="13.55" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:1.97s" x="331.52" y="160.24" width="11.12" height="3.76" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:1.99s" x="346.64" y="161.74" width="11.12" height="2.26" rx="1.5" fill="#AE9DA7"/></g>
 <g class="o o3"><rect class="bar" style="animation-delay:2.00s" x="361.76" y="161.74" width="11.12" height="2.26" rx="1.5" fill="#AE9DA7"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:2.02s" x="376.88" y="161.74" width="11.12" height="2.26" rx="1.5" fill="#AE9DA7"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:2.04s" x="392.00" y="158.73" width="11.12" height="5.27" rx="1.5" fill="#AE9DA7"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:2.05s" x="407.12" y="162.00" width="11.12" height="2.00" rx="1.5" fill="#AE9DA7"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:2.06s" x="422.24" y="157.98" width="11.12" height="6.02" rx="1.5" fill="#AE9DA7"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:2.08s" x="437.36" y="162.00" width="11.12" height="2.00" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:2.02s" x="376.88" y="158.73" width="11.12" height="5.27" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:2.04s" x="392.00" y="162.00" width="11.12" height="2.00" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:2.05s" x="407.12" y="157.98" width="11.12" height="6.02" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:2.06s" x="422.24" y="162.00" width="11.12" height="2.00" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:2.08s" x="437.36" y="161.74" width="11.12" height="2.26" rx="1.5" fill="#AE9DA7"/></g>
 <g class="o o3"><rect class="bar" style="animation-delay:2.09s" x="452.48" y="162.00" width="11.12" height="2.00" rx="1.5" fill="#AE9DA7" opacity=".35"/></g>
 <g class="o o3"><text x="12" y="181.68" textLength="58.8" fill="#AE9DA7">29d ago</text></g>
 <g class="o o3"><text x="423.6" y="181.68" textLength="42" fill="#AE9DA7">today</text></g>
@@ -101,11 +101,11 @@ text{font-family:'Courier Prime',ui-monospace,SFMono-Regular,Menlo,Consolas,'Lib
 <g class="o o3"><rect class="bar" style="animation-delay:2.09s" x="184.10" y="295.00" width="14.90" height="2.00" rx="1.5" fill="#AE9DA7"/></g>
 <g class="o o3"><rect class="bar" style="animation-delay:2.11s" x="203.00" y="294.31" width="14.90" height="2.69" rx="1.5" fill="#AE9DA7"/></g>
 <g class="o o3"><rect class="bar" style="animation-delay:2.13s" x="221.90" y="295.00" width="14.90" height="2.00" rx="1.5" fill="#AE9DA7" opacity=".35"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:2.14s" x="240.80" y="283.54" width="14.90" height="13.46" rx="1.5" fill="#AE9DA7"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:2.15s" x="259.70" y="284.88" width="14.90" height="12.12" rx="1.5" fill="#AE9DA7"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:2.17s" x="278.60" y="290.27" width="14.90" height="6.73" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:2.14s" x="240.80" y="282.19" width="14.90" height="14.81" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:2.15s" x="259.70" y="283.54" width="14.90" height="13.46" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:2.17s" x="278.60" y="291.62" width="14.90" height="5.38" rx="1.5" fill="#AE9DA7"/></g>
 <g class="o o3"><rect class="bar" style="animation-delay:2.19s" x="297.50" y="288.92" width="14.90" height="8.08" rx="1.5" fill="#AE9DA7"/></g>
-<g class="o o3"><rect class="bar" style="animation-delay:2.20s" x="316.40" y="263.35" width="14.90" height="33.65" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><rect class="bar" style="animation-delay:2.20s" x="316.40" y="262.00" width="14.90" height="35.00" rx="1.5" fill="#AE9DA7"/></g>
 <g class="o o3"><rect class="bar" style="animation-delay:2.21s" x="335.30" y="268.73" width="14.90" height="28.27" rx="1.5" fill="#AE9DA7"/></g>
 <g class="o o3"><rect class="bar" style="animation-delay:2.23s" x="354.20" y="272.77" width="14.90" height="24.23" rx="1.5" fill="#AE9DA7"/></g>
 <g class="o o3"><rect class="bar" style="animation-delay:2.25s" x="373.10" y="279.50" width="14.90" height="17.50" rx="1.5" fill="#AE9DA7"/></g>
@@ -121,14 +121,14 @@ text{font-family:'Courier Prime',ui-monospace,SFMono-Regular,Menlo,Consolas,'Lib
 <g class="o o3"><text x="12" y="352.68" textLength="142.8" fill="#DDDDDD" font-weight="bold">PUSHES BY WEEKDAY</text></g>
 <g class="o o3"><text x="398.4" y="352.68" textLength="67.2" fill="#7EDA29">peak Fri</text></g>
 <g class="o o3"><text x="12" y="371.68" textLength="25.2" fill="#AE9DA7">Mon</text></g>
-<g class="o o3"><rect class="hbar" style="animation-delay:2.26s" x="54" y="362" width="121.89" height="11" rx="1.5" fill="#AE9DA7"/></g>
-<g class="o o3"><text x="448.8" y="371.68" textLength="16.8" fill="#AE9DA7">31</text></g>
+<g class="o o3"><rect class="hbar" style="animation-delay:2.26s" x="54" y="362" width="133.69" height="11" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><text x="448.8" y="371.68" textLength="16.8" fill="#AE9DA7">34</text></g>
 <g class="o o3"><text x="12" y="390.68" textLength="25.2" fill="#AE9DA7">Tue</text></g>
 <g class="o o3"><rect class="hbar" style="animation-delay:2.31s" x="54" y="381" width="82.57" height="11" rx="1.5" fill="#AE9DA7"/></g>
 <g class="o o3"><text x="448.8" y="390.68" textLength="16.8" fill="#AE9DA7">21</text></g>
 <g class="o o3"><text x="12" y="409.68" textLength="25.2" fill="#AE9DA7">Wed</text></g>
-<g class="o o3"><rect class="hbar" style="animation-delay:2.36s" x="54" y="400" width="43.25" height="11" rx="1.5" fill="#AE9DA7"/></g>
-<g class="o o3"><text x="448.8" y="409.68" textLength="16.8" fill="#AE9DA7">11</text></g>
+<g class="o o3"><rect class="hbar" style="animation-delay:2.36s" x="54" y="400" width="39.32" height="11" rx="1.5" fill="#AE9DA7"/></g>
+<g class="o o3"><text x="448.8" y="409.68" textLength="16.8" fill="#AE9DA7">10</text></g>
 <g class="o o3"><text x="12" y="428.68" textLength="25.2" fill="#AE9DA7">Thu</text></g>
 <g class="o o3"><rect class="hbar" style="animation-delay:2.41s" x="54" y="419" width="66.84" height="11" rx="1.5" fill="#AE9DA7"/></g>
 <g class="o o3"><text x="448.8" y="428.68" textLength="16.8" fill="#AE9DA7">17</text></g>
@@ -141,7 +141,7 @@ text{font-family:'Courier Prime',ui-monospace,SFMono-Regular,Menlo,Consolas,'Lib
 <g class="o o3"><text x="12" y="485.68" textLength="25.2" fill="#AE9DA7">Sun</text></g>
 <g class="o o3"><rect class="hbar" style="animation-delay:2.56s" x="54" y="476" width="133.69" height="11" rx="1.5" fill="#AE9DA7"/></g>
 <g class="o o3"><text x="448.8" y="485.68" textLength="16.8" fill="#AE9DA7">34</text></g>
-<g class="o o3"><text x="12" y="523.68" textLength="176.4" fill="#AE9DA7">258 pushes to 6 repos</text></g>
-<g class="o o3"><text x="331.2" y="523.68" textLength="134.4" fill="#AE9DA7">as of 7 Dec 2026</text></g>
+<g class="o o3"><text x="12" y="523.68" textLength="176.4" fill="#AE9DA7">260 pushes to 7 repos</text></g>
+<g class="o o3"><text x="331.2" y="523.68" textLength="134.4" fill="#AE9DA7">as of 8 Dec 2026</text></g>
 </g>
 </svg>
